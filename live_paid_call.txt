@@ -1,0 +1,36 @@
+
+> blockchainiq-x402-ai-sdk@1.0.0 example
+> node examples/paid-call.js
+
+{
+  "verdict": "caution",
+  "reasons": [
+    "top-importance event within 72h: US jobs report (2026-12-04)",
+    "Blockchain IQ flag: 1 high-importance event in the next 48h: US jobs report (2026-12-04 08:30 ET)"
+  ],
+  "nextTopEvent": {
+    "title": "US jobs report",
+    "date": "2026-12-04",
+    "timeET": "08:30",
+    "source": "https://fred.stlouisfed.org/releases/calendar?rid=50"
+  },
+  "asOf": "2026-12-02T09:10:54.388Z",
+  "disclaimer": "Market data and analysis, not investment advice.",
+  "settlements": [
+    {
+      "success": true,
+      "payer": "0x1A7Dc2677391D49FB3001AD5a1aa89A573c9b865",
+      "transaction": "0xc459ebb11a88694e5ba65a49002116f1ddfc7357eb338be7719c849d876bd5dd",
+      "network": "eip155:8453"
+    },
+    {
+      "success": true,
+      "payer": "0x1A7Dc2677391D49FB3001AD5a1aa89A573c9b865",
+      "transaction": "0xc3d0797f307e8a8d4601c1f982d997e5115136d6cc2cb7081498df39a6cae58b",
+      "network": "eip155:8453"
+    }
+  ],
+  "costUsd": 0.06
+}
+settlement tx: 0xc459ebb11a88694e5ba65a49002116f1ddfc7357eb338be7719c849d876bd5dd
+settlement tx: 0xc3d0797f307e8a8d4601c1f982d997e5115136d6cc2cb7081498df39a6cae58b

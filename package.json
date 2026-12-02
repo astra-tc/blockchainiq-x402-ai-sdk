@@ -1,0 +1,22 @@
+{
+  "name": "blockchainiq-x402-ai-sdk",
+  "version": "1.0.0",
+  "description": "Vercel AI SDK tools for Blockchain IQ's x402 pay-per-call crypto data API, plus gateTool() to put a pre-trade risk gate in front of any trading tool (USDC on Base)",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "example": "node examples/paid-call.js"
+  },
+  "author": "Astra Trading Co",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@x402/evm": "^2.28.0",
+    "@x402/fetch": "^2.28.0",
+    "ai": "^6.0.0",
+    "viem": "^2.57.11",
+    "zod": "^3.25.0"
+  },
+  "engines": { "node": ">=20" },
+  "repository": { "type": "git", "url": "https://github.com/astra-tc/blockchainiq-x402-ai-sdk" }
+}
